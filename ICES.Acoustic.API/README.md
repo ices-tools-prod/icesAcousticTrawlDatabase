@@ -1,20 +1,12 @@
 ## 🧭 README.md
 
-```markdown
 # ICES Acoustic/Biotic File Submission and Validation
 
 This repository provides an **R script** for uploading, validating, and downloading **Acoustic** or **Biotic** dataset files via the [ICES Acoustic API](https://acoustic.ices.dk).
 
 ---
 
-## 📁 Files
 
-```
-
-├── ices_submit_validate_xml.R     # Main R script
-└── README.md                      # Documentation
-
-````
 
 ---
 
@@ -24,9 +16,7 @@ This repository provides an **R script** for uploading, validating, and download
 - R package:
   ```r
   install.packages("httr")
-````
 
----
 
 ## 🚀 Usage
 
